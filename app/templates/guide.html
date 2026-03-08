@@ -1,0 +1,270 @@
+{% extends "base.html" %}
+{% block title %}Guide : louer un appartement en Île-de-France en 2026{% endblock %}
+
+{% block content %}
+<article class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+
+    <!-- Article header -->
+    <header class="mb-10">
+        <div class="flex items-center gap-2 text-sm text-brand-600 font-medium mb-3">
+            <span>📖 Guide</span>
+            <span class="text-slate-300">·</span>
+            <time datetime="2026-03-01">Mars 2026</time>
+            <span class="text-slate-300">·</span>
+            <span>8 min de lecture</span>
+        </div>
+        <h1 class="text-3xl md:text-4xl font-extrabold text-slate-800 mb-4 leading-tight">
+            Guide complet : louer un appartement en Île-de-France en 2026
+        </h1>
+        <p class="text-lg text-slate-500 leading-relaxed">
+            Tout ce que vous devez savoir pour trouver un logement avec un budget serré
+            dans la région parisienne — conseils, astuces et réalité du marché.
+        </p>
+    </header>
+
+    <!-- Table of contents -->
+    <nav class="bg-slate-50 rounded-xl border border-slate-200 p-6 mb-10">
+        <h2 class="text-sm font-bold text-slate-700 uppercase tracking-wider mb-3">Sommaire</h2>
+        <ol class="text-sm text-brand-600 space-y-1.5 list-decimal list-inside">
+            <li><a href="#marche" class="hover:underline">L'état du marché locatif en 2026</a></li>
+            <li><a href="#budget" class="hover:underline">Quel budget pour quel logement ?</a></li>
+            <li><a href="#villes" class="hover:underline">Les meilleures villes à petit budget</a></li>
+            <li><a href="#dossier" class="hover:underline">Constituer un dossier solide</a></li>
+            <li><a href="#garant" class="hover:underline">Pas de garant ? Les solutions</a></li>
+            <li><a href="#assurance" class="hover:underline">L'assurance habitation obligatoire</a></li>
+            <li><a href="#conseils" class="hover:underline">Nos 7 conseils pour décrocher un logement</a></li>
+        </ol>
+    </nav>
+
+    <div class="prose prose-slate max-w-none">
+
+        <!-- Section 1 -->
+        <section id="marche" class="mb-10">
+            <h2 class="text-2xl font-bold text-slate-800 mb-4">1. L'état du marché locatif en Île-de-France en 2026</h2>
+            <p class="text-slate-600 leading-relaxed mb-4">
+                Le marché locatif parisien reste l'un des plus tendus d'Europe en mars 2026. Avec un taux de vacance
+                inférieur à 2% dans Paris intra-muros et une demande toujours supérieure à l'offre, trouver un
+                logement abordable demande méthode et persévérance.
+            </p>
+            <p class="text-slate-600 leading-relaxed mb-4">
+                Les prix moyens au m² pour une location :
+            </p>
+            <div class="overflow-x-auto mb-4">
+                <table class="w-full text-sm border border-slate-200 rounded-lg overflow-hidden">
+                    <thead class="bg-slate-100">
+                        <tr>
+                            <th class="px-4 py-2 text-left font-semibold text-slate-700">Zone</th>
+                            <th class="px-4 py-2 text-left font-semibold text-slate-700">Prix moyen /m²/mois</th>
+                            <th class="px-4 py-2 text-left font-semibold text-slate-700">Studio 20m²</th>
+                            <th class="px-4 py-2 text-left font-semibold text-slate-700">T2 35m²</th>
+                        </tr>
+                    </thead>
+                    <tbody class="text-slate-600">
+                        <tr class="border-t border-slate-100">
+                            <td class="px-4 py-2">Paris centre (1–8e)</td>
+                            <td class="px-4 py-2">35–45 €</td>
+                            <td class="px-4 py-2">700–900 €</td>
+                            <td class="px-4 py-2">1 200–1 600 €</td>
+                        </tr>
+                        <tr class="border-t border-slate-100">
+                            <td class="px-4 py-2">Paris est (11, 19, 20e)</td>
+                            <td class="px-4 py-2">28–35 €</td>
+                            <td class="px-4 py-2">560–700 €</td>
+                            <td class="px-4 py-2">980–1 200 €</td>
+                        </tr>
+                        <tr class="border-t border-slate-100">
+                            <td class="px-4 py-2">Petite couronne (92, 93, 94)</td>
+                            <td class="px-4 py-2">20–30 €</td>
+                            <td class="px-4 py-2">400–600 €</td>
+                            <td class="px-4 py-2">700–1 050 €</td>
+                        </tr>
+                        <tr class="border-t border-slate-100">
+                            <td class="px-4 py-2">Grande couronne</td>
+                            <td class="px-4 py-2">15–22 €</td>
+                            <td class="px-4 py-2">300–440 €</td>
+                            <td class="px-4 py-2">525–770 €</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Section 2 -->
+        <section id="budget" class="mb-10">
+            <h2 class="text-2xl font-bold text-slate-800 mb-4">2. Quel budget pour quel logement ?</h2>
+            <p class="text-slate-600 leading-relaxed mb-4">
+                La règle des propriétaires : vos revenus doivent représenter <strong>3 fois le loyer</strong>.
+                Pour un loyer de 700 €, il faut donc justifier d'au moins 2 100 € nets mensuels.
+            </p>
+            <div class="bg-brand-50 border border-brand-200 rounded-xl p-5 mb-4">
+                <p class="text-brand-800 text-sm font-medium">
+                    💡 <strong>Astuce :</strong> Avec un budget de 500–800 €/mois, concentrez-vous sur les studios
+                    et T2 en petite couronne. Utilisez notre
+                    <a href="/search?max_price=800" class="text-brand-600 font-bold hover:underline">moteur de
+                        recherche</a>
+                    pour voir les offres disponibles.
+                </p>
+            </div>
+        </section>
+
+        <!-- Section 3 -->
+        <section id="villes" class="mb-10">
+            <h2 class="text-2xl font-bold text-slate-800 mb-4">3. Les meilleures villes à petit budget</h2>
+            <p class="text-slate-600 leading-relaxed mb-4">
+                Voici les villes d'Île-de-France offrant le meilleur rapport qualité/prix/accessibilité :
+            </p>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4">
+                <div class="bg-white rounded-xl shadow-sm border border-slate-100 p-4">
+                    <h3 class="font-bold text-slate-700 mb-2">🏆 Top rapport qualité-prix</h3>
+                    <ul class="text-sm text-slate-600 space-y-1">
+                        <li>• <strong>Saint-Denis</strong> — Studios dès 480 €, métro L13 + futur L15</li>
+                        <li>• <strong>Ivry-sur-Seine</strong> — T2 dès 650 €, métro L7</li>
+                        <li>• <strong>Montreuil</strong> — Quartiers branchés, T2 dès 700 €</li>
+                        <li>• <strong>Créteil</strong> — T2/T3 dès 650 €, métro L8</li>
+                    </ul>
+                </div>
+                <div class="bg-white rounded-xl shadow-sm border border-slate-100 p-4">
+                    <h3 class="font-bold text-slate-700 mb-2">🚇 Meilleur accès transport</h3>
+                    <ul class="text-sm text-slate-600 space-y-1">
+                        <li>• <strong>Courbevoie</strong> — La Défense à pied, studios ~700 €</li>
+                        <li>• <strong>Pantin</strong> — Canal de l'Ourcq, L5 direct Paris</li>
+                        <li>• <strong>Bagneux</strong> — L4 prolongée (2024), studios ~550 €</li>
+                        <li>• <strong>Saint-Ouen</strong> — L14, proche Puces, studios ~580 €</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 4 -->
+        <section id="dossier" class="mb-10">
+            <h2 class="text-2xl font-bold text-slate-800 mb-4">4. Constituer un dossier solide</h2>
+            <p class="text-slate-600 leading-relaxed mb-4">
+                Un dossier complet et bien présenté fait la différence. Voici les pièces indispensables :
+            </p>
+            <ul class="text-slate-600 space-y-2 mb-4">
+                <li class="flex items-start gap-2 text-sm">
+                    <span class="text-emerald-500 mt-0.5">✓</span>
+                    <span><strong>Pièce d'identité</strong> en cours de validité</span>
+                </li>
+                <li class="flex items-start gap-2 text-sm">
+                    <span class="text-emerald-500 mt-0.5">✓</span>
+                    <span><strong>3 derniers bulletins de salaire</strong> ou attestation de revenus</span>
+                </li>
+                <li class="flex items-start gap-2 text-sm">
+                    <span class="text-emerald-500 mt-0.5">✓</span>
+                    <span><strong>Dernier avis d'imposition</strong></span>
+                </li>
+                <li class="flex items-start gap-2 text-sm">
+                    <span class="text-emerald-500 mt-0.5">✓</span>
+                    <span><strong>Contrat de travail</strong> ou attestation employeur</span>
+                </li>
+                <li class="flex items-start gap-2 text-sm">
+                    <span class="text-emerald-500 mt-0.5">✓</span>
+                    <span><strong>Quittances de loyer</strong> des 3 derniers mois (si applicable)</span>
+                </li>
+                <li class="flex items-start gap-2 text-sm">
+                    <span class="text-emerald-500 mt-0.5">✓</span>
+                    <span><strong>Garant</strong> avec les mêmes justificatifs</span>
+                </li>
+            </ul>
+        </section>
+
+        <!-- Section 5 — Garant with affiliate CTA -->
+        <section id="garant" class="mb-10">
+            <h2 class="text-2xl font-bold text-slate-800 mb-4">5. Pas de garant ? Les solutions en 2026</h2>
+            <p class="text-slate-600 leading-relaxed mb-4">
+                Pas de famille en France ou de garant disponible ? Plusieurs services en ligne
+                peuvent se porter garant pour vous :
+            </p>
+            <!-- Affiliate CTA inline -->
+            <div class="bg-gradient-to-r from-brand-500 to-brand-600 rounded-xl p-5 text-white mb-4">
+                <div class="flex flex-col md:flex-row items-center gap-4">
+                    <div class="flex-1">
+                        <h3 class="font-bold text-lg mb-1">🤝 Garantme, Unkle, Cautioneo</h3>
+                        <p class="text-blue-100 text-sm">
+                            Obtenez un garant certifié en 24h, accepté par 98% des propriétaires.
+                            Coût : environ 3,5 à 4,5% du loyer annuel.
+                        </p>
+                    </div>
+                    <a href="https://www.garantme.fr?utm_source=apartmentfinder&utm_medium=affiliate&utm_campaign=guide_garant"
+                        target="_blank" rel="sponsored noopener noreferrer"
+                        class="bg-white text-brand-700 font-bold text-sm px-5 py-2.5 rounded-lg shadow hover:shadow-lg transition-all whitespace-nowrap">
+                        Obtenir un garant →
+                    </a>
+                </div>
+            </div>
+            <p class="text-slate-600 leading-relaxed">
+                Alternative gratuite : la <strong>garantie Visale</strong> d'Action Logement
+                — gratuite pour les moins de 30 ans ou les salariés du secteur privé en mobilité.
+                <a href="https://www.visale.fr" target="_blank" rel="noopener"
+                    class="text-brand-600 hover:underline">visale.fr</a>
+            </p>
+        </section>
+
+        <!-- Section 6 — Assurance with affiliate CTA -->
+        <section id="assurance" class="mb-10">
+            <h2 class="text-2xl font-bold text-slate-800 mb-4">6. L'assurance habitation : obligatoire</h2>
+            <p class="text-slate-600 leading-relaxed mb-4">
+                En France, tout locataire doit souscrire une <strong>assurance multirisques habitation (MRH)</strong>
+                avant la remise des clés. Elle couvre les dégâts des eaux, incendies, vols et votre
+                responsabilité civile.
+            </p>
+            <div class="bg-gradient-to-r from-emerald-500 to-emerald-600 rounded-xl p-5 text-white mb-4">
+                <div class="flex flex-col md:flex-row items-center gap-4">
+                    <div class="flex-1">
+                        <h3 class="font-bold text-lg mb-1">🛡️ Assurez-vous en 2 minutes</h3>
+                        <p class="text-emerald-100 text-sm">
+                            Des assureurs 100% en ligne comme Luko ou Orus proposent des MRH dès 3,50 €/mois,
+                            souscription immédiate avec attestation instantanée.
+                        </p>
+                    </div>
+                    <a href="https://www.luko.eu/fr?utm_source=apartmentfinder&utm_medium=affiliate&utm_campaign=guide_assurance"
+                        target="_blank" rel="sponsored noopener noreferrer"
+                        class="bg-white text-emerald-700 font-bold text-sm px-5 py-2.5 rounded-lg shadow hover:shadow-lg transition-all whitespace-nowrap">
+                        Comparer les offres →
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 7 -->
+        <section id="conseils" class="mb-10">
+            <h2 class="text-2xl font-bold text-slate-800 mb-4">7. Nos 7 conseils pour décrocher un logement</h2>
+            <ol class="text-slate-600 space-y-3 list-decimal list-inside">
+                <li class="text-sm leading-relaxed"><strong>Soyez réactif</strong> — les bons plans partent en quelques
+                    heures. Configurez des alertes sur Leboncoin et SeLoger.</li>
+                <li class="text-sm leading-relaxed"><strong>Élargissez votre zone</strong> — ne vous limitez pas à
+                    Paris. La petite couronne offre d'excellentes options.</li>
+                <li class="text-sm leading-relaxed"><strong>Préparez votre dossier à l'avance</strong> — ayez un PDF
+                    complet prêt à envoyer immédiatement.</li>
+                <li class="text-sm leading-relaxed"><strong>Privilégiez les particuliers</strong> — sur PAP ou
+                    LocService, vous évitez les frais d'agence.</li>
+                <li class="text-sm leading-relaxed"><strong>Visitez tôt le matin</strong> — les premières visites ont
+                    plus de chances d'aboutir.</li>
+                <li class="text-sm leading-relaxed"><strong>Négociez intelligemment</strong> — proposez un paiement
+                    d'avance ou un bail plus long.</li>
+                <li class="text-sm leading-relaxed"><strong>Utilisez ApartmentFinder</strong> — notre <a href="/search"
+                        class="text-brand-600 hover:underline">moteur de recherche</a> centralise les critères et vous
+                    redirige vers les meilleures plateformes.</li>
+            </ol>
+        </section>
+
+    </div>
+
+    <!-- CTA at end of article -->
+    <div class="bg-slate-100 rounded-2xl p-8 text-center mt-10">
+        <h3 class="text-xl font-bold text-slate-800 mb-3">Prêt à chercher votre appartement ? 🏠</h3>
+        <p class="text-slate-500 text-sm mb-6">Utilisez notre outil gratuit pour lancer votre recherche dès maintenant.
+        </p>
+        <a href="/search"
+            class="inline-flex items-center gap-2 bg-gradient-to-r from-brand-600 to-brand-500 hover:from-brand-700 hover:to-brand-600 text-white font-bold py-3 px-8 rounded-xl shadow-lg hover:shadow-xl transition-all">
+            🔍 Rechercher un appartement
+        </a>
+    </div>
+
+</article>
+
+<!-- Affiliate cards below article -->
+{% include "partials/affiliates.html" %}
+
+{% endblock %}

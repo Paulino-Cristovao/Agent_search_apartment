@@ -1,0 +1,39 @@
+{# AdSense ad unit placeholder — Reusable partial #}
+{# Replace YOUR_ADSENSE_ID with your real ca-pub-XXXXX ID #}
+
+{% macro ad_unit(slot_id="", format="auto", style="display:block", class="") %}
+<div class="adsense-unit {{ class }}" data-requires-consent="true" style="min-height: 90px;">
+    <ins class="adsbygoogle" style="{{ style }}" data-ad-client="ca-pub-YOUR_ADSENSE_ID" data-ad-slot="{{ slot_id }}"
+        data-ad-format="{{ format }}" data-full-width-responsive="true"></ins>
+    <script>
+        if (window.adsenseConsent) {
+            (adsbygoogle = window.adsbygoogle || []).push({});
+        }
+    </script>
+</div>
+{% endmacro %}
+
+{% macro ad_banner(slot_id="1234567890") %}
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+    <div class="bg-slate-100 rounded-xl p-2 text-center border border-slate-200 overflow-hidden">
+        {{ ad_unit(slot_id=slot_id, format="horizontal", style="display:block; text-align:center;", class="rounded-lg")
+        }}
+        <p class="text-[10px] text-slate-400 mt-1">Publicité</p>
+    </div>
+</div>
+{% endmacro %}
+
+{% macro ad_in_feed(slot_id="0987654321") %}
+<div
+    class="listing-card bg-slate-50 rounded-2xl border-2 border-dashed border-slate-200 overflow-hidden flex flex-col items-center justify-center p-6 min-h-[280px]">
+    {{ ad_unit(slot_id=slot_id, format="fluid", style="display:block;") }}
+    <p class="text-[10px] text-slate-400 mt-2">Publicité</p>
+</div>
+{% endmacro %}
+
+{% macro ad_sidebar(slot_id="1122334455") %}
+<div class="bg-white rounded-xl shadow-sm border border-slate-100 p-3 sticky top-20">
+    {{ ad_unit(slot_id=slot_id, format="rectangle", style="display:inline-block; width:300px; height:250px;") }}
+    <p class="text-[10px] text-slate-400 text-center mt-1">Publicité</p>
+</div>
+{% endmacro %}

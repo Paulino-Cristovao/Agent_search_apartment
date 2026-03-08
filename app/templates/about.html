@@ -1,0 +1,88 @@
+{% extends "base.html" %}
+{% block title %}À propos{% endblock %}
+
+{% block content %}
+<section class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+
+    <!-- Hero -->
+    <div class="text-center mb-12">
+        <div class="text-5xl mb-4">🏠</div>
+        <h1 class="text-3xl font-bold text-slate-800 mb-4">À propos d'ApartmentFinder</h1>
+        <p class="text-lg text-slate-500 max-w-2xl mx-auto">
+            Un outil simple et gratuit pour trouver un appartement à louer
+            en Île-de-France — même avec un petit budget.
+        </p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-12">
+        <!-- Mission -->
+        <div class="bg-white rounded-xl shadow-sm border border-slate-100 p-6">
+            <h2 class="text-lg font-bold text-slate-700 mb-3">🎯 Notre mission</h2>
+            <p class="text-slate-600 text-sm leading-relaxed">
+                Chercher un logement à Paris et en Île-de-France avec un budget de 500 à 800 €/mois
+                est un véritable défi. ApartmentFinder centralise les recherches et vous redirige
+                vers les plateformes officielles (Leboncoin, SeLoger, Bien'ici, PAP)
+                avec des filtres pré-remplis correspondant à vos critères.
+            </p>
+        </div>
+
+        <!-- How it works -->
+        <div class="bg-white rounded-xl shadow-sm border border-slate-100 p-6">
+            <h2 class="text-lg font-bold text-slate-700 mb-3">⚙️ Comment ça marche</h2>
+            <ol class="text-slate-600 text-sm leading-relaxed space-y-2 list-decimal list-inside">
+                <li>Choisissez vos critères (ville, budget, surface, pièces)</li>
+                <li>Parcourez les exemples de biens pour vous faire une idée du marché</li>
+                <li>Cliquez sur les liens directs pour consulter les vraies annonces</li>
+                <li>Découvrez aussi nos services partenaires (assurance, garant, déménagement)</li>
+            </ol>
+        </div>
+
+        <!-- Market reality -->
+        <div class="bg-white rounded-xl shadow-sm border border-slate-100 p-6">
+            <h2 class="text-lg font-bold text-slate-700 mb-3">📊 La réalité du marché en 2026</h2>
+            <p class="text-slate-600 text-sm leading-relaxed">
+                En mars 2026, le marché locatif parisien reste extrêmement tendu.
+                Avec un budget ≤ 800 €/mois, les options réalistes sont :
+            </p>
+            <ul class="text-slate-600 text-sm mt-2 space-y-1 list-disc list-inside">
+                <li>Studios en proche banlieue (Saint-Denis, Montreuil, Ivry…)</li>
+                <li>Colocations dans Paris intra-muros</li>
+                <li>Chambres chez l'habitant</li>
+                <li>T2 dans les communes de grande couronne</li>
+            </ul>
+        </div>
+
+        <!-- Tech -->
+        <div class="bg-white rounded-xl shadow-sm border border-slate-100 p-6">
+            <h2 class="text-lg font-bold text-slate-700 mb-3">🛠️ Technologie</h2>
+            <p class="text-slate-600 text-sm leading-relaxed mb-3">
+                ApartmentFinder est un projet open source construit avec :
+            </p>
+            <div class="flex flex-wrap gap-2">
+                <span class="bg-slate-100 text-slate-600 px-3 py-1 rounded-full text-xs font-medium">Python</span>
+                <span class="bg-slate-100 text-slate-600 px-3 py-1 rounded-full text-xs font-medium">FastAPI</span>
+                <span class="bg-slate-100 text-slate-600 px-3 py-1 rounded-full text-xs font-medium">Jinja2</span>
+                <span class="bg-slate-100 text-slate-600 px-3 py-1 rounded-full text-xs font-medium">Tailwind CSS</span>
+                <span class="bg-slate-100 text-slate-600 px-3 py-1 rounded-full text-xs font-medium">Unsplash</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Disclaimer -->
+    <div class="bg-amber-50 border border-amber-200 rounded-xl p-6 text-center">
+        <p class="text-amber-800 text-sm leading-relaxed">
+            <strong>⚠️ Note importante :</strong> Les annonces présentées sur ApartmentFinder sont des
+            <strong>exemples de démonstration</strong> avec des prix réalistes pour l'Île-de-France en 2025–2026.
+            Pour consulter de vraies annonces, utilisez les liens directs vers les plateformes officielles.
+        </p>
+    </div>
+
+    <!-- CTA -->
+    <div class="text-center mt-10">
+        <a href="/search"
+            class="inline-flex items-center gap-2 bg-gradient-to-r from-brand-600 to-brand-500 hover:from-brand-700 hover:to-brand-600 text-white font-bold py-3 px-8 rounded-xl shadow-lg hover:shadow-xl transition-all">
+            🔍 Commencer une recherche
+        </a>
+    </div>
+</section>
+{% endblock %}
